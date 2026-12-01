@@ -4,11 +4,15 @@ I’m building a home IT lab with hardware I already own. I want useful services
 
 The first working service is Pi-hole on a Raspberry Pi 4 that I administer over SSH. I verified an allowed request through Quad9, an exact deny returning `0.0.0.0` with `Blocked (exact)` in Query Log, and restored resolution after removing the test entries. These explicit desktop lookups left household DNS settings unchanged.
 
-The active compute host is now a mini PC running Ubuntu Server. SSH after reboot, the Cockpit dashboard and Docker's test container are working. Coding-assistant CLIs are installed; authentication, project workloads and automatic task routing between PCs are next steps.
+The compute host is a headless mini PC running Ubuntu Server. I verified SSH after reboot, Cockpit access and Docker's test container. Both coding-assistant CLIs are installed and signed in. On Ubuntu, I created the HomeLab layout and verified that its project catalog discovered a scratch folder. My next milestone is to open that workspace from Windows and verify where the session runs.
 
 The evidence distinguishes captured output, reported actions and pending checks. Private identifiers are omitted from the project record.
 
 ## Explore the build
+
+**Design and roadmap**
+
+[HomeLab design](docs/homelab-design.md) · [Plan tree and milestones](docs/homelab-plan.md)
 
 **Pi-hole and networking**
 
@@ -16,7 +20,7 @@ The evidence distinguishes captured output, reported actions and pending checks.
 
 **Mini PC foundation**
 
-[Mini PC journal](journal/mini-pc-foundation.md) · [Host baseline](evidence/images/minipc-host-baseline.png) · [Docker check](evidence/images/minipc-docker-check.png) · [CLI versions](evidence/images/minipc-cli-versions.png)
+[Mini PC journal](journal/mini-pc-foundation.md) · [Host baseline](evidence/images/minipc-host-baseline.png) · [Docker check](evidence/images/minipc-docker-check.png) · [CLI versions](evidence/images/minipc-cli-versions.png) · [Workspace pilot](journal/workspace-pilot.md)
 
 ## Current setup
 
@@ -56,7 +60,8 @@ The Archer AX11000 remains an access point. The GL.iNet GL-X3000 Spitz AX remain
 | Mini PC Ubuntu foundation — 17 November | Ubuntu 26.04.1 LTS, SSH after reboot and authenticated Cockpit dashboard captured. Hardware reported as Ryzen 5 5560U / 16 GB RAM. |
 | Mini PC host-health baseline | Before Docker/CLI installation: 13 GiB available RAM, zero swap used, 424G available on `/`, Cockpit socket active and zero failed units listed. |
 | Docker foundation | `hello-world` container succeeded; Docker Compose v5.8.0 captured. No project stack tested yet. |
-| Coding-assistant tools | Codex CLI 0.170.0 and Claude Code 2.1.327 version checks passed. Sign-ins and workload resource use remain unverified. |
+| Coding-assistant tools | Codex CLI 0.170.0 and Claude Code 2.1.327 version checks passed. I completed both sign-ins on Ubuntu. Desktop sessions and workload measurements are next. |
+| Workspace catalog | The layout is present on Ubuntu. The catalog discovered a scratch folder created with `mkdir`. |
 | Household DNS filtering | Not changed during this exercise; review privacy and recovery before any wider rollout |
 
 ![Pi-hole Query Log evidence for the completed DNS cycle](evidence/images/dns-cycle.png)
@@ -73,6 +78,6 @@ The [build journal](journal/pi-foundation.md) and [terminal evidence](evidence/p
 
 The [desktop DNS pilot journal](journal/pihole-desktop-pilot.md) follows the next practical step: using Pi-hole from the desktop, checking Chrome, and practicing DNS rollback with selected sanitized evidence.
 
-The [mini PC foundation journal](journal/mini-pc-foundation.md) records the move to a dedicated Ubuntu compute host, its baseline checks, Docker verification and installed CLI versions. The next goal is to run Linux workloads on the mini PC while keeping desktop-specific actions on the desktop, then measure real resource use.
+The [mini PC foundation journal](journal/mini-pc-foundation.md) records the move to a dedicated Ubuntu compute host, its baseline checks, Docker verification and installed CLI versions. The [HomeLab plan](docs/homelab-plan.md) tracks the next checks for remote project work, recovery and real workload measurements.
 
 I’m doing this as a guided build, using Codex for explanations, troubleshooting assistance and documentation. The journal distinguishes my actions from the diagnostics Codex performed.

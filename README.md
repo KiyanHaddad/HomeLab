@@ -4,7 +4,7 @@ I’m building a home IT lab with hardware I already own. I want useful services
 
 The first working service is Pi-hole on a Raspberry Pi 4 that I administer over SSH. I verified an allowed request through Quad9, an exact deny returning `0.0.0.0` with `Blocked (exact)` in Query Log, and restored resolution after removing the test entries. These explicit desktop lookups left household DNS settings unchanged.
 
-The compute host is a headless mini PC running Ubuntu Server. I verified SSH after reboot, Cockpit access and Docker's test container. Both coding-assistant CLIs are installed and signed in. On Ubuntu, I created the HomeLab layout and verified that its project catalog discovered a scratch folder. My next milestone is to open that workspace from Windows and verify where the session runs.
+The compute host is a headless mini PC running Ubuntu Server. I verified SSH after reboot, Cockpit access and Docker's test container. Both coding-assistant CLIs are installed and signed in. On Ubuntu, I created the HomeLab layout and verified automatic project discovery. I opened the pilot from Codex Desktop on Windows and confirmed its commands ran in the intended Ubuntu folder.
 
 The evidence distinguishes captured output, reported actions and pending checks. Private identifiers are omitted from the project record.
 

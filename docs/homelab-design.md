@@ -55,7 +55,7 @@ Keep service definitions in `infrastructure/` and procedures, changes and result
 
 Each project uses one canonical directory and a permanent catalog ID. Use the project README for the purpose, how to run or test it, and the current checkpoint. The local catalog discovers project folders directly under configured roots and retains project IDs as new folders appear. A project can also be registered by its exact path. The catalog records native chat references and archives projects by status. Each live chat continues in its native app. The portfolio gets reviewed documentation and test outcomes.
 
-I verified the HomeLab layout and discovery of a scratch folder on Ubuntu. The next live check is opening that workspace from Codex Desktop. [Workspace pilot results](../journal/workspace-pilot.md)
+I verified the HomeLab layout and discovery of a scratch folder on Ubuntu, then confirmed that commands from a Codex Desktop chat ran in the pilot folder. [Workspace pilot results](../journal/workspace-pilot.md)
 
 | Record | What it stores | How it stays organized |
 | --- | --- | --- |

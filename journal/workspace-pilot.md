@@ -27,7 +27,11 @@ python3 "$catalog" show workspace-pilot
 | Existing workspace registration | The catalog showed HomeLab as active. |
 | Automatic discovery | `list` showed `workspace-pilot` after `mkdir` created it. |
 | First lookup | `show workspace-pilot` displayed an assigned ID and the expected folder. |
+| Repeat lookup | A second `show workspace-pilot` returned the same ID, active status, and folder. |
+| Key-based SSH | A fresh login from Windows ran without a password prompt. The Ubuntu login shell found the signed-in Codex CLI and opened the pilot folder. |
+| Desktop SSH connection | The Codex Desktop connection panel showed the Ubuntu host as connected. Its project inventory listed the pilot as a saved remote project. |
+| Desktop execution | I confirmed that `hostname` and `pwd` from the pilot's Codex Desktop chat matched the intended Ubuntu host and project folder. |
 
-Next I will check the ID on a second lookup and open the pilot folder from Codex Desktop. A `pwd` from that session will verify its remote working directory.
+The repeat lookup and Desktop execution checks close this pilot. The next session will test transferring an existing Codex fork to a matching Git project on Ubuntu and reopening it from the terminal.
 
 [HomeLab roadmap](../docs/homelab-plan.md#workspace-rollout) · [Project storage design](../docs/homelab-design.md#project-storage-and-identity)

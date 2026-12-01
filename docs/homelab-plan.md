@@ -1,8 +1,8 @@
 # HomeLab plan tree
 
-**Current checkpoint, 30 November 2026.** I applied the workspace layout on Ubuntu, registered HomeLab and verified discovery of a scratch folder. Both assistant CLIs are signed in on Ubuntu. Next I will confirm catalog identity on a repeat lookup and verify the workspace opened from Codex Desktop. The Windows chat fork is ready for a separate transfer test. [Ubuntu workspace pilot](../journal/workspace-pilot.md)
+**Current checkpoint, 30 November 2026.** The Ubuntu workspace pilot is complete. I verified discovery and repeat lookup of the scratch project. Commands from its Codex Desktop chat reported the expected Ubuntu host and project folder. Both assistant CLIs are signed in on Ubuntu. Next I will transfer the saved Windows Codex fork and test reopening it on Ubuntu. [Ubuntu workspace pilot](../journal/workspace-pilot.md)
 
-Before applying the layout on Ubuntu, I rehearsed it locally with synthetic projects. I verified discovery of 500 new folders across two workspace roots, preservation of existing IDs and chat references during a catalog upgrade, and recovery of records from a SQLite snapshot. Integration with the native apps remains pending.
+Before applying the layout on Ubuntu, I rehearsed it locally with synthetic projects. I verified discovery of 500 new folders across two workspace roots, preservation of existing IDs and chat references during a catalog upgrade, and recovery of records from a SQLite snapshot. The next app tests cover the Codex chat transfer, Claude's remote session and two-way messaging.
 
 ```text
 HomeLab
@@ -14,7 +14,7 @@ HomeLab
 ├── Ubuntu and containers
 │   ├── Verified  SSH after reboot and Cockpit access at setup
 │   ├── Verified  Docker test container, Compose and CLI versions
-│   ├── Next      Save the mini PC project in Codex Desktop
+│   ├── Verified  Codex Desktop runs in the Ubuntu pilot workspace
 │   └── Planned   Run and recover one small Compose application
 ├── Claude and Codex
 │   ├── Next      Open both interactive apps in a test folder
@@ -25,7 +25,7 @@ HomeLab
 └── Operations and expansion
     ├── Planned   Restore lab data and measure a real workload
     ├── Planned   Verify private off-site access when needed
-    ├── Planned   Continue a saved Codex chat on the mini PC
+    ├── Next      Continue a saved Codex chat on the mini PC
     ├── Later     Defensive Linux and network labs
     └── Later     Automation, Kubernetes and a small cloud deployment
 ```
